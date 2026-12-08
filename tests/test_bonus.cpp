@@ -55,6 +55,18 @@ int main() {
 	CHECK_EQ(views.atRank(5)->id, 5);
 	CHECK_EQ(views.countInRange(0, 0), 4);
 
+	// Remove one of several equal view keys; the others must stay correct.
+	views.remove(0, 2);
+	CHECK_EQ(views.count(), 4);
+	CHECK_EQ(views.atRank(1)->id, 3);
+	CHECK_EQ(views.atRank(2)->id, 1);
+	CHECK_EQ(views.atRank(4)->id, 5);
+	CHECK_EQ(views.countInRange(0, 0), 3);
+	views.remove(2, 3);
+	CHECK_EQ(views.count(), 3);
+	CHECK_EQ(views.atRank(1)->id, 1);
+	CHECK_EQ(views.atRank(3)->id, 5);
+
 	// Delete Inception from the rating tree.
 	ratings.remove(8.8, 2);
 	CHECK_EQ(ratings.count(), 4);
