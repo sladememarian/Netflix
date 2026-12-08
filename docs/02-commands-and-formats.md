@@ -76,6 +76,8 @@ A movie name may contain spaces. The parser takes the last three tokens as `cate
 - every user and every history node with `prev`/`next` links;
 - both order-statistics trees: key, id, `subtree_size`, height, left/right links.
 
+The Top K heap is built and destroyed inside each `TopKMovies` query, so there is no persistent heap state to print.
+
 ## Small assumptions
 
 The PDF leaves some formats open. This project uses:
