@@ -1,0 +1,14 @@
+AddUser 1 A
+AddMovie 1 One X 2000 5.0
+AddMovie 2 Two X 2001 6.0
+WatchMovie 1 1
+WatchMovie 1 1
+MovieAtRank 1 views
+UndoWatch 1
+MovieAtRank 1 views
+MovieAtRank 2 views
+PrintHistory 1
+UndoWatch 1
+PrintHistory 1
+UndoWatch 1
+MovieAtRank 1 views

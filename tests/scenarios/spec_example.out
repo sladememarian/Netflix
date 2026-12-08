@@ -1,0 +1,15 @@
+Error: movie id already exists
+id: 2, name: Inception, category: SciFi, year: 2010, rating: 8.8, views: 0
+1: Interstellar (2014) - 8.6
+2: Inception (2010) - 8.8
+1: Inception - 8.8
+2: Interstellar - 8.6
+1: Inception - 8.8
+3: Memento - 8.4
+1: Interstellar - 0
+Count: 3
+3: Memento - 8.4
+4: Dunkirk - 7.8
+5: Tenet - 7.5
+Error: invalid rank
+Error: invalid range

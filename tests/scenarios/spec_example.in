@@ -1,0 +1,15 @@
+AddMovie 1 Interstellar SciFi 2014 8.6
+AddMovie 2 Inception SciFi 2010 8.8
+AddMovie 1 Tenet SciFi 2020 7.5
+FindMovie 2
+PrintCatalogSorted
+TopKMovies 2 rating
+AddMovie 3 Tenet SciFi 2020 7.5
+AddMovie 4 Dunkirk War 2017 7.8
+AddMovie 5 Memento Thriller 2000 8.4
+MovieAtRank 1 rating
+MovieAtRank 3 rating
+MovieAtRank 1 views
+CountInRange rating 7.5 8.4
+MovieAtRank 9 rating
+CountInRange rating 9 5

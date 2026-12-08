@@ -1,0 +1,54 @@
+Error: user id already exists
+1: Interstellar - 3
+2: Inception - 1
+Count: 2
+2: Inception - 1
+3: Tenet - 0
+1: Interstellar (2014) - 8.6
+2: Inception (2010) - 8.8
+3: Interstellar (2014) - 8.6
+id: 1, name: Interstellar, category: SciFi, year: 2014, rating: 8.6, views: 3
+1: Interstellar (2014) - 8.6
+2: Inception (2010) - 8.8
+2: Inception - 8.8
+1: Interstellar - 8.6
+3: Tenet - 7.5
+2: Inception - 2010
+1: Interstellar - 2014
+3: Tenet - 2020
+Error: movie not found
+1: Inception - 1
+Count: 2
+1: Inception - 1
+2: Tenet - 0
+1: Inception (2010) - 8.8
+Error: movie not found
+Error: user not found
+Error: movie not found
+Error: user not found
+Error: history is empty
+Error: user not found
+Error: invalid parameters
+Error: invalid parameters
+Error: invalid k
+1: Inception - 1
+2: Tenet - 0
+1: Inception - 8.8
+2: Tenet - 7.5
+=== Movie Catalog (AVL by id) ===
+movies=2
+id=2 name=Inception year=2010 rating=8.8 views=1 height=2 left=- right=3
+id=3 name=Tenet year=2020 rating=7.5 views=0 height=1 left=- right=-
+=== Users and Watch Histories ===
+User 1 (Ali)
+  [1] movie_id=2 name=Inception prev=null next=null
+User 2 (Sara)
+  history: empty
+=== Rating Order-Statistics AVL ===
+nodes=2
+key=8.8 id=2 subtree_size=1 height=1 left=- right=-
+key=7.5 id=3 subtree_size=2 height=2 left=8.8(id=2) right=-
+=== Views Order-Statistics AVL ===
+nodes=2
+key=1 id=2 subtree_size=2 height=2 left=- right=0(id=3)
+key=0 id=3 subtree_size=1 height=1 left=- right=-

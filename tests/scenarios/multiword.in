@@ -1,0 +1,7 @@
+AddUser 7 Amir Pouyan
+AddMovie 10 The Matrix SciFi 1999 8.7
+FindMovie 10
+PrintCatalogSorted
+AddMovie 11 Blade Runner 2049 SciFi 2017 8.0
+FindMovie 11
+PrintStructures

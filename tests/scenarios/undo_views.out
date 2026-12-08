@@ -1,0 +1,8 @@
+1: One - 2
+id: 1, name: One, category: X, year: 2000, rating: 5, views: 2
+1: One - 2
+2: Two - 0
+1: One (2000) - 5
+id: 1, name: One, category: X, year: 2000, rating: 5, views: 2
+Error: history is empty
+1: One - 2

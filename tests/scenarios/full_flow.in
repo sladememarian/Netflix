@@ -1,0 +1,36 @@
+AddUser 1 Ali
+AddUser 2 Sara
+AddUser 1 Reza
+AddMovie 1 Interstellar SciFi 2014 8.6
+AddMovie 2 Inception SciFi 2010 8.8
+AddMovie 3 Tenet SciFi 2020 7.5
+WatchMovie 1 1
+WatchMovie 1 2
+WatchMovie 1 1
+WatchMovie 2 1
+MovieAtRank 1 views
+MovieAtRank 2 views
+CountInRange views 0 1
+PrintHistory 1
+UndoWatch 1
+PrintHistory 1
+SortMovies rating desc
+SortMovies year asc
+DeleteMovie 1
+FindMovie 1
+MovieAtRank 1 views
+CountInRange views 0 5
+PrintHistory 1
+PrintHistory 2
+DeleteMovie 1
+WatchMovie 9 2
+WatchMovie 1 99
+UndoWatch 9
+UndoWatch 2
+PrintHistory 9
+SortMovies score desc
+SortMovies rating sideways
+TopKMovies 0 rating
+TopKMovies 5 views
+TopKMovies 99 rating
+PrintStructures

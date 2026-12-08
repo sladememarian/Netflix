@@ -1,0 +1,73 @@
+20: LL (2003) - 8
+30: Left (2001) - 7
+40: LR (2004) - 8.5
+50: Root (2000) - 5
+60: RL (2005) - 9
+70: Right (2002) - 6
+80: RR (2006) - 9.5
+1: RR - 9.5
+7: Root - 5
+Count: 5
+1: RR - 9.5
+2: RL - 9
+3: LR - 8.5
+4: LL - 8
+5: Left - 7
+Error: movie not found
+20: LL (2003) - 8
+30: Left (2001) - 7
+40: LR (2004) - 8.5
+60: RL (2005) - 9
+70: Right (2002) - 6
+80: RR (2006) - 9.5
+1: RR - 9.5
+6: Right - 6
+Count: 5
+1: RR - 9.5
+2: RL - 9
+3: LR - 8.5
+4: LL - 8
+5: Left - 7
+1: RR - 9.5
+2: RL - 9
+3: LR - 8.5
+1: Left (2001) - 7
+2: Right (2002) - 6
+1: Left - 1
+Count: 5
+3: LL - 0
+4: LR - 0
+5: NewRoot - 0
+6: RL - 0
+7: RR - 0
+=== Movie Catalog (AVL by id) ===
+movies=7
+id=20 name=LL year=2003 rating=8 views=0 height=1 left=- right=-
+id=30 name=Left year=2001 rating=7 views=1 height=3 left=20 right=40
+id=40 name=LR year=2004 rating=8.5 views=0 height=2 left=- right=50
+id=50 name=NewRoot year=2007 rating=5.5 views=0 height=1 left=- right=-
+id=60 name=RL year=2005 rating=9 views=0 height=4 left=30 right=70
+id=70 name=Right year=2002 rating=6 views=1 height=2 left=- right=80
+id=80 name=RR year=2006 rating=9.5 views=0 height=1 left=- right=-
+=== Users and Watch Histories ===
+User 1 (Ali)
+  [1] movie_id=30 name=Left prev=null next=70
+  [2] movie_id=70 name=Right prev=30 next=null
+=== Rating Order-Statistics AVL ===
+nodes=7
+key=9.5 id=80 subtree_size=1 height=1 left=- right=-
+key=9 id=60 subtree_size=3 height=2 left=9.5(id=80) right=8.5(id=40)
+key=8.5 id=40 subtree_size=1 height=1 left=- right=-
+key=8 id=20 subtree_size=7 height=3 left=9(id=60) right=6(id=70)
+key=7 id=30 subtree_size=1 height=1 left=- right=-
+key=6 id=70 subtree_size=3 height=2 left=7(id=30) right=5.5(id=50)
+key=5.5 id=50 subtree_size=1 height=1 left=- right=-
+=== Views Order-Statistics AVL ===
+nodes=7
+key=1 id=30 subtree_size=1 height=1 left=- right=-
+key=1 id=70 subtree_size=2 height=2 left=1(id=30) right=-
+key=0 id=20 subtree_size=7 height=4 left=1(id=70) right=0(id=60)
+key=0 id=40 subtree_size=2 height=2 left=- right=0(id=50)
+key=0 id=50 subtree_size=1 height=1 left=- right=-
+key=0 id=60 subtree_size=4 height=3 left=0(id=40) right=0(id=80)
+key=0 id=80 subtree_size=1 height=1 left=- right=-

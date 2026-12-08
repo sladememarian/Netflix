@@ -1,0 +1,31 @@
+AddMovie 1 Interstellar SciFi 2014 8.6
+AddMovie 2 Inception SciFi 2010 8.8
+AddMovie 3 Tenet SciFi 2020 7.5
+AddMovie 4 Dunkirk War 2017 7.8
+AddMovie 5 Memento Thriller 2000 8.4
+MovieAtRank 1 rating
+MovieAtRank 3 rating
+MovieAtRank 1 views
+MovieAtRank 5 views
+CountInRange rating 7.5 8.4
+CountInRange rating 8.4 8.8
+CountInRange rating 9.0 10.0
+MovieAtRank 9 rating
+CountInRange rating 9 5
+MovieAtRank 2 score
+AddUser 1 Ali
+AddUser 2 Sara
+WatchMovie 1 3
+WatchMovie 2 3
+WatchMovie 1 3
+MovieAtRank 1 views
+MovieAtRank 2 views
+MovieAtRank 5 views
+CountInRange views 0 2
+UndoWatch 1
+MovieAtRank 1 views
+PrintHistory 1
+DeleteMovie 3
+MovieAtRank 1 views
+MovieAtRank 5 views
+CountInRange views 0 2

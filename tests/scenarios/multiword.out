@@ -1,0 +1,18 @@
+id: 10, name: The Matrix, category: SciFi, year: 1999, rating: 8.7, views: 0
+10: The Matrix (1999) - 8.7
+id: 11, name: Blade Runner 2049, category: SciFi, year: 2017, rating: 8, views: 0
+=== Movie Catalog (AVL by id) ===
+movies=2
+id=10 name=The Matrix year=1999 rating=8.7 views=0 height=2 left=- right=11
+id=11 name=Blade Runner 2049 year=2017 rating=8 views=0 height=1 left=- right=-
+=== Users and Watch Histories ===
+User 7 (Amir Pouyan)
+  history: empty
+=== Rating Order-Statistics AVL ===
+nodes=2
+key=8.7 id=10 subtree_size=2 height=2 left=- right=8(id=11)
+key=8 id=11 subtree_size=1 height=1 left=- right=-
+=== Views Order-Statistics AVL ===
+nodes=2
+key=0 id=10 subtree_size=2 height=2 left=- right=0(id=11)
+key=0 id=11 subtree_size=1 height=1 left=- right=-

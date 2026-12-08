@@ -1,0 +1,27 @@
+AddUser 1 Ali
+AddMovie 50 Root SciFi 2000 5.0
+AddMovie 30 Left SciFi 2001 7.0
+AddMovie 70 Right SciFi 2002 6.0
+AddMovie 20 LL SciFi 2003 8.0
+AddMovie 40 LR SciFi 2004 8.5
+AddMovie 60 RL SciFi 2005 9.0
+AddMovie 80 RR SciFi 2006 9.5
+WatchMovie 1 30
+WatchMovie 1 70
+WatchMovie 1 50
+PrintCatalogSorted
+MovieAtRank 1 rating
+MovieAtRank 7 rating
+CountInRange rating 7.0 9.5
+DeleteMovie 50
+FindMovie 50
+PrintCatalogSorted
+MovieAtRank 1 rating
+MovieAtRank 6 rating
+CountInRange rating 7.0 9.5
+TopKMovies 3 rating
+PrintHistory 1
+AddMovie 50 NewRoot SciFi 2007 5.5
+MovieAtRank 1 views
+CountInRange views 0 0
+PrintStructures

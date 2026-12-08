@@ -1,0 +1,17 @@
+AddUser 1 A
+AddMovie 5 Five X 2000 5.0
+AddMovie 2 Two X 2001 5.0
+AddMovie 9 Nine X 2002 5.0
+AddMovie 1 One X 2003 5.0
+TopKMovies 4 views
+MovieAtRank 1 views
+MovieAtRank 4 views
+CountInRange views 0 0
+WatchMovie 1 5
+WatchMovie 1 5
+TopKMovies 4 views
+MovieAtRank 1 views
+MovieAtRank 2 views
+CountInRange views 0 0
+CountInRange views 2 2
+CountInRange views 1 2
