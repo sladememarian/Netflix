@@ -33,6 +33,7 @@ class NetflixSystem {
 		void movieAtRank(string words[], int count);
 		void countInRange(string words[], int count);
 		void printStructures();
+		void help();
 
 		User* getUser(int id);
 		int metricIndex(const string& name);

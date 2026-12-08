@@ -11,7 +11,12 @@ All core data structures are implemented from scratch. No STL containers are use
 - Stable merge sort for movie sorting (Part 4).
 - Bonus: two augmented AVL order-statistics trees for rank and range queries.
 - `PrintStructures` for inspecting the internal trees, users and list links.
+- Interactive console: Netflix-style `N` intro, colored output, `>>` prompt, `Help` and `Exit`.
 - Exact error messages from the spec and all listed edge cases.
+
+Console colors, the intro and the prompt appear only in an interactive terminal.
+When input or output is redirected, the program prints the same plain text used by
+the tests and scenario files.
 
 ## Project layout
 
@@ -29,8 +34,12 @@ Windows:
 
 ```
 .\build.ps1
+.\build\mini_netflix.exe
 Get-Content tests\scenarios\spec_example.in | .\build\mini_netflix.exe
 ```
+
+Run the program with no redirection to see the intro and colored prompt.
+Type `Help` for commands and `Exit` to quit.
 
 Tests:
 
@@ -67,6 +76,7 @@ The PDF leaves a few output formats unspecified. The chosen formats are listed i
 - `TopKMovies` with `k <= 0`: `Error: invalid k`.
 - `SortMovies`: prints `id: name - sortedValue`.
 - `UndoWatch`: prints the removed movie's full info.
+- `Help` prints the command list; `Exit` is handled by `main`.
 - Ratings use normal C++ double formatting (`8.8`, `8`, `7.5`).
 
 The bonus spec says rating keys are unique but every movie starts with `views = 0`.

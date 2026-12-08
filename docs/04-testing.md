@@ -16,9 +16,13 @@ On Linux/macOS: `make test`.
 | `tests/test_history.cpp` | push back, undo, remove all occurrences (head + middle + duplicates), remove missing id, clear |
 | `tests/test_topk_sort.cpp` | heap order with ties, views order, merge sort by rating/views/year in both directions, tie by id, empty/single arrays |
 | `tests/test_bonus.cpp` | rank queries, range count, range print + global ranks, views ties, `remove` + re-insert after `views` changes, invalid rank, `subtree_size` in structure output |
-| `tests/test_system.cpp` | exact command outputs for the PDF sample, user/history errors, delete cleanup, TopK/Sort validation, bonus sample, PrintStructures markers |
+| `tests/test_system.cpp` | exact command outputs for the PDF sample, user/history errors, delete cleanup, TopK/Sort validation, bonus sample, `Help`, PrintStructures markers |
 
 `tests/test_common.h` is a tiny CHECK/CHECK_EQ harness.
+
+The interactive intro, prompt and colors are intentionally not tested: they only run
+when stdin/stdout are terminals. Redirected runs use the plain `ConsoleUI` path and
+still match every scenario `.out` file byte for byte.
 
 ## Input scenarios
 

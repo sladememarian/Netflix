@@ -90,6 +90,22 @@ int main() {
 	{
 		ostringstream output;
 		NetflixSystem system(output);
+		system.processLine("Help");
+		system.processLine("help");
+
+		string text = output.str();
+		CHECK(text.find("Available commands:\n") != string::npos);
+		CHECK(text.find("  AddUser id name\n") != string::npos);
+		CHECK(text.find("  AddMovie id name category year rating\n") != string::npos);
+		CHECK(text.find("  PrintStructures\n") != string::npos);
+		CHECK(text.find("  Help\n") != string::npos);
+		CHECK(text.find("  Exit\n") != string::npos);
+		CHECK(text.find("Error:") == string::npos);
+	}
+
+	{
+		ostringstream output;
+		NetflixSystem system(output);
 		system.processLine("AddMovie 1 A X 2000 7.0");
 		system.processLine("AddMovie 2 B X 2001 9.0");
 		system.processLine("AddMovie 3 C X 2002 8.0");

@@ -7,6 +7,7 @@ The program reads one command per line and answers immediately. Every command is
 ```
 main/                  source code
   main.cpp             reads lines, calls NetflixSystem
+  ConsoleUI.*          interactive intro, prompt, colors, plain-output fallback
   NetflixSystem.*      command parser + all command handlers
   CatalogAVL.*         Part 1: AVL tree keyed by movie id
   WatchHistory.*       Part 3: doubly linked list per user
@@ -23,13 +24,18 @@ report/                Persian design reports
 
 ## Main data flow
 
-1. `main.cpp` reads a line with `getline`.
-2. `NetflixSystem::processLine` splits the line on spaces.
-3. The right handler runs (for example `AddMovie`).
-4. The handler updates the structures and writes to the output stream.
-5. `main` keeps reading until end of input.
+1. `ConsoleUI` checks whether stdin and stdout are interactive terminals.
+2. In interactive mode it plays the intro and prints the welcome text and `>>` prompt.
+3. `main.cpp` reads a line with `getline` and handles `Exit` / `Quit`.
+4. `NetflixSystem::processLine` splits the line on spaces.
+5. The right handler runs (for example `AddMovie`).
+6. The handler updates the structures and writes to a per-command `ostringstream`.
+7. `ConsoleUI` prints that buffer with colors in a terminal, or as plain text when redirected.
+8. `main` keeps reading until `Exit`, `Quit`, or end of input.
 
-`NetflixSystem` receives `ostream&` in its constructor. The real program passes `cout`; tests pass an `ostringstream` so output can be checked exactly.
+`NetflixSystem` receives `ostream&` in its constructor. `main` passes a reusable
+`ostringstream`; tests pass their own `ostringstream` so output can be checked exactly.
+This keeps all structures and command logic independent from console presentation.
 
 ## Ownership and pointers
 

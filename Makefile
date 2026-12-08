@@ -2,7 +2,8 @@ CXX ?= g++
 CXXFLAGS ?= -std=c++11 -Wall -Wextra -I main
 
 COMMON = main/TextUtils.cpp main/CatalogAVL.cpp main/WatchHistory.cpp \
-	main/TopKHeap.cpp main/MergeSort.cpp main/OrderStatAVL.cpp main/NetflixSystem.cpp
+	main/TopKHeap.cpp main/MergeSort.cpp main/OrderStatAVL.cpp main/NetflixSystem.cpp \
+	main/ConsoleUI.cpp
 
 TESTS = test_catalog test_history test_topk_sort test_bonus test_system
 

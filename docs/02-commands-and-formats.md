@@ -2,6 +2,20 @@
 
 Input is read line by line. All errors use `Error: ...`.
 
+## Console commands
+
+| Command | Behavior |
+|---|---|
+| `Help` / `help` | Prints the available commands. |
+| `Exit` / `exit` / `Quit` / `quit` | Stops the program. Handled by `main`, not by `NetflixSystem`. |
+
+In an interactive terminal the program shows a Netflix-style `N` intro, a `>>` prompt,
+and colored output. The colors are based on line content: errors are red, headers
+magenta, counts yellow, movie info cyan, numeric results green, and details gray.
+
+When stdin or stdout is redirected, the intro, prompt and colors are disabled and the
+program writes plain text only. This is what the tests and scenario files compare.
+
 ## Catalog
 
 | Command | Behavior |
@@ -88,4 +102,5 @@ The PDF leaves some formats open. This project uses:
 - full movie info for `UndoWatch`;
 - `Error: invalid user id` for a user id outside `[1, 10000]` (not graded in the PDF);
 - `Error: unknown command` for an unknown command name.
+- `Help` lists the commands; it never changes the data structures.
 - Ratings are printed with the default C++ formatting (`8.8`, `8`, `7.5`).

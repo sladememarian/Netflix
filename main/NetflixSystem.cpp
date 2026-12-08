@@ -110,9 +110,30 @@ void NetflixSystem::processLine(const string& line) {
 		countInRange(words, count);
 	} else if(command == "PrintStructures") {
 		printStructures();
+	} else if(command == "Help" || command == "help") {
+		help();
 	} else {
 		out << "Error: unknown command\n";
 	}
+}
+
+void NetflixSystem::help() {
+	out << "Available commands:\n"
+		<< "  AddUser id name\n"
+		<< "  AddMovie id name category year rating\n"
+		<< "  DeleteMovie movie_id\n"
+		<< "  FindMovie movie_id\n"
+		<< "  PrintCatalogSorted\n"
+		<< "  TopKMovies k rating|views\n"
+		<< "  WatchMovie user_id movie_id\n"
+		<< "  UndoWatch user_id\n"
+		<< "  PrintHistory user_id\n"
+		<< "  SortMovies rating|views|year asc|desc\n"
+		<< "  MovieAtRank k rating|views\n"
+		<< "  CountInRange rating|views low high\n"
+		<< "  PrintStructures\n"
+		<< "  Help\n"
+		<< "  Exit\n";
 }
 
 void NetflixSystem::addUser(string words[], int count) {

@@ -20,7 +20,9 @@ Run the program:
 Get-Content tests\scenarios\spec_example.in | .\build\mini_netflix.exe
 ```
 
-Interactive mode: run `.\build\mini_netflix.exe` and type commands, then Ctrl+Z and Enter.
+Interactive mode: run `.\build\mini_netflix.exe` with no redirection. It shows the
+Netflix-style `N` intro, a colored `>>` prompt, and `Help` / `Exit` support.
+Command output is colored by content. Ctrl+Z and Enter also ends input.
 
 ## Linux / macOS
 
@@ -38,5 +40,6 @@ sort are written from scratch.
 
 ## Output stream
 
-`NetflixSystem` writes to an `ostream&`. The program passes `cout`; tests pass an
-`ostringstream` to compare the exact output.
+`NetflixSystem` writes to an `ostream&`. `main` passes a reusable `ostringstream`;
+`ConsoleUI` then prints that text with colors in a terminal, or plainly when output is
+redirected. Tests pass their own `ostringstream` to compare the exact plain output.

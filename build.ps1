@@ -13,7 +13,8 @@ $common = @(
 	"main/TopKHeap.cpp",
 	"main/MergeSort.cpp",
 	"main/OrderStatAVL.cpp",
-	"main/NetflixSystem.cpp"
+	"main/NetflixSystem.cpp",
+	"main/ConsoleUI.cpp"
 )
 
 Write-Host "Building main program..."
